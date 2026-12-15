@@ -20,13 +20,12 @@ gtf: reference/Homo_sapiens.GRCh37.75.gtf.gz
 
 # Processed ATAC-seq data
 # https://zenodo.org/records/7581535/files/Consolidated_list_merged_ATAC_peaks.bed
-
-# ENCODE blacklist
-# https://github.com/Boyle-Lab/Blacklist/blob/master/lists/hg38-blacklist.v2.bed.gz
-
-# Locally generated BED: 251,994 of 253,618 original peaks retained after blacklist filtering
-atac: reference/ATAC_peaks_blacklist_filtered.hg38.bed
+atac: reference/Consolidated_list_merged_ATAC_peaks.bed
 atac_build: GRCh38
+
+# ENCODE blacklist v2 (GRCh38)
+# https://github.com/Boyle-Lab/Blacklist/blob/master/lists/hg38-blacklist.v2.bed.gz
+blacklist: reference/hg38-blacklist.v2.bed.gz
 
 # UCSC liftOver chain for conversion from hg38 to hg19
 # https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToHg19.over.chain.gz
