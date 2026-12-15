@@ -120,10 +120,8 @@ print(f'Imputed and phased VCFs: {len(vcfs)}')
 print(f'Selected donors: {len(manifest)}')
 print(f'Total VCF size: {manifest.bytes.sum() / 1e9:.2f} GB')
 
-# Expected results based on the archived ENA report
 # ENA analysis records: 695
 # Submitted files: 1625
 # Imputed and phased VCFs: 573
 # Selected donors: 90
-# Exact iPSC matches: 90
 # Total VCF size: 43.41 GB
