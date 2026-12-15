@@ -1,0 +1,13 @@
+biotype	annotation	n_genes	n_annotated	supported_pct
+"antisense"	"ATAC"	2742	5158	53.160139588988
+"antisense"	"Full_union"	3092	5158	59.9457153935634
+"antisense"	"Promoter_pooled"	1639	5158	31.7758821248546
+"antisense"	"Promoter_temporal"	1636	5158	31.7177200465297
+"lincRNA"	"ATAC"	2881	6932	41.5608770917484
+"lincRNA"	"Full_union"	3357	6932	48.4275822273514
+"lincRNA"	"Promoter_pooled"	1066	6932	15.3779572994807
+"lincRNA"	"Promoter_temporal"	1064	6932	15.3491055972302
+"protein_coding"	"ATAC"	14559	19411	75.0038637885735
+"protein_coding"	"Full_union"	15384	19411	79.2540312194117
+"protein_coding"	"Promoter_pooled"	12396	19411	63.8606975426305
+"protein_coding"	"Promoter_temporal"	12386	19411	63.8091803616506
