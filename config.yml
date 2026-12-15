@@ -45,7 +45,6 @@ metadata_columns:
   line: donor_short_id
   day: day
   batch: experiment
-  pseudotime: null
 
 # Locally prepared mapping between cell lines and biological donors
 line_map: data/line_map.tsv

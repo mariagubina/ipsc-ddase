@@ -1,6 +1,6 @@
 # Data, intermediate files and local outputs
-/data/
-/reference/
+/data
+/reference
 /intermediate/
 /results/
 /logs/
