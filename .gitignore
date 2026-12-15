@@ -1,0 +1,16 @@
+# Data, intermediate files and local outputs
+/data/
+/reference/
+/intermediate/
+/results/
+/logs/
+/tmp/
+__pycache__/
+*.pyc
+*.bak
+*.log
+.Rhistory
+.RData
+.Rproj.user/
+.env
+.env.*

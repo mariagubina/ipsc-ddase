@@ -1,0 +1,55 @@
+# Paths are relative to the project root. All coordinates must be GRCh37.
+genome: GRCh37
+metadata: data/cell_metadata_cols.tsv
+ase_dir: data/ase
+expression: data/raw_counts.csv.zip
+gtf: reference/Homo_sapiens.GRCh37.75.gtf.gz
+atac: reference/ATAC_peaks_blacklist_filtered.hg38.bed
+# Set to GRCh37 or GRCh38 ONLY after checking the original source.
+atac_build: GRCh38
+chain: reference/hg38ToHg19.over.chain
+# Optional H3K27ac/H3K4me3 union BED already verified as GRCh37.
+histone_bed: null
+metadata_columns:
+  cell: cell_name
+  line: donor_short_id
+  day: day
+  batch: experiment
+  pseudotime: null
+# Map each original cell line to its biological donor. See README.
+line_map: data/line_map.tsv
+ase_manifest: data/ase_manifest.tsv
+genotype_manifest: data/genotype_manifest.tsv
+# Require explicit confirmation that phased GTs are chromosome-wide when PS is absent.
+# For local phase blocks, PS must match at the regulatory and reporter SNPs.
+qc:
+  min_cells: 10
+  min_depth: 30
+  min_covering_cells: 5
+  min_het_donors: 15
+  min_timepoints: 2
+  min_tf_sd: 0.1
+  min_imputation_r2: 0.8
+  min_het_gp: 0.9
+  require_imputation_quality: true
+  exclude_hla: true
+  promoter_upstream: 2000
+  promoter_downstream: 200
+  # Exact coordinate and allele matches / ASE variants.
+  min_genotype_concordance: 0.95
+motif:
+  database_pattern: HOCOMOCO.*v13|HOCOMOCO.*13
+  pvalue: 0.0001
+  threads: 8
+model:
+  # Covariates are optional; add only verified, complete and estimable columns.
+  covariates: []
+  # Use a correlated random slope only as an extension, not a screening requirement.
+  bootstrap_reps: 199
+  power_reps: 100
+  power_beta: 0.4
+  alpha: 0.05
+  seed: 782
+  top_n: 20
+  threads: 8
+  max_tests: 0 # 0 = full analysis; positive = pilot only, not confirmatory FDR

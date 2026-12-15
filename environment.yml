@@ -1,0 +1,32 @@
+name: cuomo-ddase
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - pyyaml
+  - pysam
+  - bcftools
+  - htslib
+  - bedtools
+  - plink2
+  - curl
+  - unzip
+  - r-base>=4.4
+  - r-data.table
+  - r-yaml
+  - r-glmmtmb
+  - r-lme4
+  - r-ggplot2
+  - r-dharma
+  - r-biocmanager
+  - bioconductor-edger
+  - bioconductor-genomicranges
+  - bioconductor-rtracklayer
+  - bioconductor-bsgenome.hsapiens.ucsc.hg19
+  - bioconductor-motifbreakr
+  - bioconductor-motifdb
+  - bioconductor-biocparallel
