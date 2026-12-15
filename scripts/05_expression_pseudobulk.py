@@ -125,8 +125,15 @@ if (library_sizes <= 0).any():
 write_tsv(expression_pb, 'intermediate/pseudobulk_counts.tsv')
 
 print('\n=== Final expression pseudobulk ===')
-print(f'Genes: {len(expression_pb):,}')
-print(f'Samples: {len(samples):,}')
+print(f'Genes: {len(expression_pb):,}') # 11,231
 print('\nLibrary size distribution (million counts):')
 print((library_sizes / 1e6).describe().drop('count').round(2).to_string())
-print(f'\nTotal elapsed: {(time.monotonic() - start_time) / 60:.2f} minutes')
+
+# Library size distribution (million counts):
+# mean     42.11
+# std      31.06
+# min       2.68
+# 25%      19.06
+# 50%      35.31
+# 75%      54.73
+# max     208.20
