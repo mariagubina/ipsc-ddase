@@ -3,8 +3,10 @@
 from common import *
 import subprocess
 
+target_biotypes = {'protein_coding', 'lincRNA', 'antisense'}
 genes = []
 exons = []
+all_exons = []
 
 # Extract gene and exon coordinates from the GTF annotation
 with open_text(config['gtf']) as f:
@@ -23,7 +25,15 @@ with open_text(config['gtf']) as f:
         symbol = attributes.get('gene_name', gene_id)
         biotype = attributes.get('gene_biotype', attributes.get('gene_type'))
 
-        if not gene_id or biotype != 'protein_coding':
+        if not gene_id:
+            continue
+
+        # Retain all annotated exons for reporter SNP ambiguity checks
+        if feature == 'exon':
+            all_exons.append([chromosome, int(start) - 1, int(end), gene_id])
+
+        # Restrict candidate target genes to selected biotypes
+        if biotype not in target_biotypes:
             continue
 
         if qc['exclude_hla'] and symbol.startswith('HLA-'):
@@ -44,17 +54,17 @@ with open_text(config['gtf']) as f:
 
             genes.append([
                 chromosome, max(0, promoter_start - 1),
-                promoter_end, gene_id, symbol, strand, tss
+                promoter_end, gene_id, symbol, strand, tss, biotype
             ])
         else:
             exons.append([chromosome, start - 1, end, gene_id])
 
 if not genes or not exons:
-    stop('No protein-coding annotation records')
+    stop('No eligible gene annotation records')
 
 # Construct gene and exon annotation tables
 genes = pd.DataFrame(genes, columns=[
-    'chrom', 'start', 'end', 'gene_id', 'symbol', 'strand', 'tss'
+    'chrom', 'start', 'end', 'gene_id', 'symbol', 'strand', 'tss', 'biotype'
 ])
 require_unique(genes, ['gene_id'], 'GTF genes')
 
@@ -67,6 +77,13 @@ genes[['chrom', 'start', 'end', 'gene_id']].to_csv(
     'intermediate/promoters.bed', sep='\t', header=False, index=False
 )
 exons.to_csv('intermediate/exons.bed', sep='\t', header=False, index=False)
+
+# Save all annotated exons for subsequent ambiguity checks
+all_exons = pd.DataFrame(all_exons, columns=[
+    'chrom', 'start', 'end', 'gene_id'
+]).drop_duplicates()
+
+all_exons.to_csv('intermediate/exons_all.bed', sep='\t', header=False, index=False)
 
 # Harmonize chromosome names in the ATAC-seq annotation
 atac = pd.read_csv('intermediate/atac_hg19.bed', sep='\t', header=None, usecols=[0, 1, 2])
@@ -85,8 +102,17 @@ if Path('intermediate/accessible_promoters.bed').stat().st_size == 0:
     stop('No accessible promoters: check genome build and chromosome names')
 
 # Report annotation statistics
-print(f'Protein-coding genes: {len(genes):,}')
-print(f'Distinct exon records: {len(exons):,}')
+print('Target gene biotypes:')
+print(genes.biotype.value_counts().to_string())
 
-# Protein-coding genes: 19,411
-# Distinct exon records: 447,590
+print(f'\nTarget exon records: {len(exons):,}')
+print(f'All annotated exon records: {len(all_exons):,}')
+
+# Target gene biotypes:
+# biotype
+# protein_coding    19411
+# lincRNA            6932
+# antisense          5158
+
+# Target exon records: 498,172
+# All annotated exon records: 548,441
