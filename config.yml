@@ -1,27 +1,67 @@
-# Paths are relative to the project root. All coordinates must be GRCh37.
+# Paths are relative to the project root
+# All coordinates used in the analysis must be harmonized to GRCh37
 genome: GRCh37
+
+# Cell-level metadata
+# https://zenodo.org/records/3625024/files/cell_metadata_cols.tsv
 metadata: data/cell_metadata_cols.tsv
+
+# Allele-specific read counts
+# https://zenodo.org/records/3625024/files/ase_aggregated_by_donor_open_access_lines.tar.gz
 ase_dir: data/ase
+
+# Raw gene expression counts estimated using Salmon
+# https://zenodo.org/records/3625024/files/raw_counts.csv.zip
 expression: data/raw_counts.csv.zip
+
+# Ensembl gene annotation, release 75, GRCh37
+# https://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz
 gtf: reference/Homo_sapiens.GRCh37.75.gtf.gz
+
+# Processed ATAC-seq data
+# https://zenodo.org/records/7581535/files/Consolidated_list_merged_ATAC_peaks.bed
+
+# ENCODE blacklist
+# https://github.com/Boyle-Lab/Blacklist/blob/master/lists/hg38-blacklist.v2.bed.gz
+
+# Locally generated BED: 251,994 of 253,618 original peaks retained after blacklist filtering
 atac: reference/ATAC_peaks_blacklist_filtered.hg38.bed
-# Set to GRCh37 or GRCh38 ONLY after checking the original source.
 atac_build: GRCh38
+
+# UCSC liftOver chain for conversion from hg38 to hg19
+# https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToHg19.over.chain.gz
 chain: reference/hg38ToHg19.over.chain
-# Optional H3K27ac/H3K4me3 union BED already verified as GRCh37.
-histone_bed: null
+
+# Processed ChIP-seq data
+# https://zenodo.org/records/7513233/files/Reproducible_ChIPseq_Peaks_GRCh38_hg38.zip
+chipseq_dir: reference/chipseq/peaks_hg38
+chipseq_build: GRCh38
+chipseq_processed_dir: reference/chipseq/peaks_hg19
+chipseq_marks: [H3K27ac, H3K4me3]
+chipseq_hours: [0, 12, 24, 36, 48, 72]
+
 metadata_columns:
   cell: cell_name
   line: donor_short_id
   day: day
   batch: experiment
   pseudotime: null
-# Map each original cell line to its biological donor. See README.
+
+# Locally prepared mapping between cell lines and biological donors
 line_map: data/line_map.tsv
+
+# Locally generated manifest of available ALT and TOTAL matrices
 ase_manifest: data/ase_manifest.tsv
+
+# HipSci imputed and phased genotypes (GRCh37)
+# https://www.ebi.ac.uk/ena/browser/view/PRJEB11749
+# Original ENA file report: results/qc/hipsci_file_manifest.tsv
+# Selected VCF URLs: results/qc/genotype_selected_to_review.tsv
 genotype_manifest: data/genotype_manifest.tsv
-# Require explicit confirmation that phased GTs are chromosome-wide when PS is absent.
-# For local phase blocks, PS must match at the regulatory and reporter SNPs.
+
+# Require explicit confirmation that phased GTs are chromosome-wide when PS is absent
+# For local phase blocks, PS must match at the regulatory and reporter SNPs
+# Quality control and variant selection
 qc:
   min_cells: 10
   min_depth: 30
@@ -35,16 +75,21 @@ qc:
   exclude_hla: true
   promoter_upstream: 2000
   promoter_downstream: 200
-  # Exact coordinate and allele matches / ASE variants.
+  # Minimum fraction of ASE variants with matching chromosome, position, REF and ALT
   min_genotype_concordance: 0.95
+
+# Transcription factor binding motif analysis
+# HOCOMOCO v13: https://hocomoco14.autosome.org/downloads_v13
 motif:
   database_pattern: HOCOMOCO.*v13|HOCOMOCO.*13
   pvalue: 0.0001
   threads: 8
+
+# Statistical modeling
 model:
-  # Covariates are optional; add only verified, complete and estimable columns.
+  # Covariates are optional; add only verified, complete and estimable columns
   covariates: []
-  # Use a correlated random slope only as an extension, not a screening requirement.
+  # Use a correlated random slope only as an extension, not a screening requirement
   bootstrap_reps: 199
   power_reps: 100
   power_beta: 0.4
