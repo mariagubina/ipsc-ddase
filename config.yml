@@ -35,7 +35,7 @@ chain: reference/hg38ToHg19.over.chain
 # https://zenodo.org/records/7513233/files/Reproducible_ChIPseq_Peaks_GRCh38_hg38.zip
 chipseq_dir: reference/chipseq/peaks_hg38
 chipseq_build: GRCh38
-chipseq_processed_dir: reference/chipseq/peaks_hg19
+chipseq_processed_dir: intermediate/chipseq/peaks_hg19
 chipseq_marks: [H3K27ac, H3K4me3]
 chipseq_hours: [0, 12, 24, 36, 48, 72]
 
