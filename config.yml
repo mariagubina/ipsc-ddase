@@ -81,7 +81,7 @@ qc:
 motif:
   database_pattern: HOCOMOCO.*v13|HOCOMOCO.*13
   pvalue: 0.0001
-  threads: 8
+  threads: 4
 
 # Statistical modeling
 model:

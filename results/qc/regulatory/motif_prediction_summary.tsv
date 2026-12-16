@@ -1,0 +1,9 @@
+metric	count
+"Processed SNPs"	4614
+"Reused SNPs"	4499
+"New SNPs"	115
+"Total motif hits"	27878
+"SNPs with motif hits"	4352
+"SNPs without motif hits"	262
+"TF symbols"	974
+"SNP-TF combinations"	26422
