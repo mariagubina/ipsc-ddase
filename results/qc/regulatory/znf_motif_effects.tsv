@@ -1,0 +1,5 @@
+family	effect	n_triplets	n_fdr05	n_fdr10
+"ZNF_ZFP"	"weak"	2493	57	98
+"ZNF_ZFP"	"strong"	7882	120	226
+"Other"	"strong"	6118	80	135
+"Other"	"weak"	1846	17	40

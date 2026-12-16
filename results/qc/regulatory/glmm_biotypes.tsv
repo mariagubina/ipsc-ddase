@@ -1,0 +1,4 @@
+biotype	n_triplets	successful	failed	nominal_p05	fdr05	fdr10	success_pct
+"protein_coding"	17792	17782	10	2382	269	490	99.94
+"antisense"	306	305	1	23	2	4	99.67
+"lincRNA"	241	241	0	29	3	5	100

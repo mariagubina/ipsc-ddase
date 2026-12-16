@@ -114,3 +114,7 @@ model:
   top_n: 20
   threads: 8
   max_tests: 0 # 0 = full analysis; positive = pilot only, not confirmatory FDR
+
+# Independent CRISPR screens of definitive endoderm differentiation
+# Li et al., 2019, GSE109524, Supplementary Data Set 1
+crispr_screen: reference/validation/li2019_screen_results.xlsx

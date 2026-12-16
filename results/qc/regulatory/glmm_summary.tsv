@@ -1,0 +1,10 @@
+metric	count
+"Candidate triplets"	18339
+"Successfully tested triplets"	18328
+"Failed triplets"	11
+"Triplets with fitting warnings"	10
+"Nominal p < 0.05"	2434
+"BH FDR < 0.05"	274
+"BH FDR < 0.10"	499
+"All-candidate BH FDR < 0.05"	274
+"All-candidate BH FDR < 0.10"	499

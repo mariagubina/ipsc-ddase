@@ -9,6 +9,7 @@ dependencies:
   - numpy
   - pyyaml
   - pysam
+  - openpyxl
   - bcftools
   - htslib
   - bedtools
@@ -30,3 +31,4 @@ dependencies:
   - bioconductor-motifbreakr
   - bioconductor-motifdb
   - bioconductor-biocparallel
+  - bioconductor-go.db

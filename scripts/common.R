@@ -31,8 +31,3 @@ require_columns <- function(x, columns) {
     if (length(missing))
         stop("Missing columns: ", paste(missing, collapse = ", "))
 }
-
-# Backward compatibility with existing scripts
-cfg <- config
-q <- qc
-assert_cols <- require_columns

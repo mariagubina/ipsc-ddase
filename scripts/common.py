@@ -75,13 +75,3 @@ def open_text(path):
 def stop(message):
     """Terminate script execution with an error message."""
     raise SystemExit(message)
-
-# Temporary aliases for compatibility with scripts not yet refactored
-C = config
-Q = qc
-read = read_tsv
-write = write_tsv
-unique = require_unique
-chrom = normalize_chromosome
-variant = normalize_variant
-autosome = is_autosome

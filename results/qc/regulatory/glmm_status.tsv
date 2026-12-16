@@ -1,0 +1,5 @@
+status	n_triplets	pct
+"ok"	18328	99.94
+"Invalid null model fit"	6	0.03
+"Invalid full model fit"	4	0.02
+"Insufficient within-donor TF variability"	1	0.01

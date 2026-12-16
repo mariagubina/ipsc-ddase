@@ -8,15 +8,15 @@ suppressPackageStartupMessages({
 })
 
 # Verify genome builds
-stopifnot(cfg$chipseq_build == "GRCh38", cfg$genome == "GRCh37")
+stopifnot(config$chipseq_build == "GRCh38", config$genome == "GRCh37")
 
-input_dir <- cfg$chipseq_dir
-output_dir <- cfg$chipseq_processed_dir
+input_dir <- config$chipseq_dir
+output_dir <- config$chipseq_processed_dir
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 
 autosomes <- paste0("chr", 1:22)
-chain <- import.chain(cfg$chain)
-blacklist <- import(cfg$blacklist, format = "BED")
+chain <- import.chain(config$chain)
+blacklist <- import(config$blacklist, format = "BED")
 seqlevelsStyle(blacklist) <- "UCSC"
 
 # Identify ChIP-seq peak files
@@ -26,8 +26,8 @@ if (length(peak_files) != 29)
     stop("Expected 29 ChIP-seq BED files")
 
 # Verify that all required histone marks and time points are available
-required_files <- unlist(lapply(cfg$chipseq_marks, function(mark) {
-    paste0(mark, "_h", cfg$chipseq_hours, ".bed")
+required_files <- unlist(lapply(config$chipseq_marks, function(mark) {
+    paste0(mark, "_h", config$chipseq_hours, ".bed")
 }))
 
 missing_files <- setdiff(required_files, basename(peak_files))

@@ -1,0 +1,7 @@
+subset	family	n_triplets	remap_pct	asb_pct	concordant_asb_pct	tflink_pct	any_evidence_pct	set_E_count
+"Candidates"	"ZNF_ZFP"	10375	9.01	0.05	0.05	6.47	12.9	4
+"Candidates"	"Other"	7964	36.56	1.08	0.93	50.3	60.5	56
+"FDR05"	"ZNF_ZFP"	177	9.6	0	0	5.08	13.56	0
+"FDR05"	"Other"	97	41.24	1.03	1.03	56.7	65.98	1
+"FDR10"	"ZNF_ZFP"	324	11.11	0	0	5.86	14.81	0
+"FDR10"	"Other"	175	42.29	0.57	0.57	57.71	68	1

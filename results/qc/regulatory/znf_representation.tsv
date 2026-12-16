@@ -1,0 +1,3 @@
+family	n_tfs	n_triplets	n_tested	n_nominal	n_fdr05	n_fdr10	n_tfs_fdr05	n_tfs_fdr10	candidate_pct	fdr05_pct	fdr10_pct
+"ZNF_ZFP"	258	10375	10365	1461	177	324	102	143	56.57	1.71	3.13
+"Other"	257	7964	7963	973	97	175	58	86	43.43	1.22	2.2

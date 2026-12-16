@@ -1,0 +1,6 @@
+subset	n_triplets	n_znf_triplets	znf_triplet_pct	n_tfs	n_znf_tfs	enrichment_fold
+"Candidates"	18339	10375	56.57	515	258	1
+"Tested"	18328	10365	56.55	515	258	1
+"Nominal"	2434	1461	60.02	436	228	1.061
+"FDR05"	274	177	64.6	160	102	1.142
+"FDR10"	499	324	64.93	229	143	1.148

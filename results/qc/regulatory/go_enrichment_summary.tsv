@@ -1,0 +1,5 @@
+analysis	eligible_background	annotated_background	selected_total	annotated_selected	n_strata	n_go_terms	n_nominal_standard	n_nominal_stratified	n_fdr05_standard	n_fdr05_stratified
+"TF_all"	515	508	160	160	10	1158	3	12	0	0
+"Target_all"	2139	1942	191	180	5	2996	75	90	0	0
+"TF_supported"	306	304	54	54	21	1019	19	15	0	0
+"Target_supported"	1493	1364	71	67	8	2524	50	64	0	0

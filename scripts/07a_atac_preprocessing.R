@@ -8,11 +8,11 @@ suppressPackageStartupMessages({
 })
 
 # Verify genome builds
-stopifnot(cfg$atac_build == "GRCh38", cfg$genome == "GRCh37")
+stopifnot(config$atac_build == "GRCh38", config$genome == "GRCh37")
 
 # Load ATAC-seq peaks and the GRCh38 blacklist
-peaks <- import(cfg$atac, format = "BED")
-blacklist <- import(cfg$blacklist, format = "BED")
+peaks <- import(config$atac, format = "BED")
+blacklist <- import(config$blacklist, format = "BED")
 
 seqlevelsStyle(peaks) <- "UCSC"
 seqlevelsStyle(blacklist) <- "UCSC"
@@ -29,7 +29,7 @@ cat("Retained peaks:", n_filtered, "\n")
 cat(sprintf("Retention rate: %.2f%%\n", 100 * n_filtered / n_input))
 
 # Convert GRCh38 coordinates to GRCh37
-chain <- import.chain(cfg$chain)
+chain <- import.chain(config$chain)
 lifted <- liftOver(peaks, chain)
 n_mappings <- lengths(lifted)
 
