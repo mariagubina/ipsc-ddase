@@ -1,0 +1,6 @@
+adastra_status	n_pairs	pct
+snp_not_found	13058	74.261
+tf_file_unavailable	3225	18.341
+tested_nonsignificant	1214	6.904
+significant_REF	54	0.307
+significant_ALT	33	0.188

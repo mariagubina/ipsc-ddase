@@ -1,0 +1,10 @@
+metric	count
+Candidate SNP-TF pairs	17584
+Queryable SNP-TF pairs	14359
+Pairs with position matches	1301
+Pairs with allele matches	1301
+Pairs with unique allele matches	1301
+Tested ASB pairs	1301
+Significant ASB pairs	87
+SNPs with significant ASB	78
+TFs with significant ASB	49
