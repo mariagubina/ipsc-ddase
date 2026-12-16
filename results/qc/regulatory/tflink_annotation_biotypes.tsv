@@ -1,0 +1,4 @@
+biotype	n_pairs	supported_pairs	target_genes	supported_pct
+antisense	292	2	29	0.68
+lincRNA	241	0	25	0.0
+protein_coding	17138	4460	2086	26.02

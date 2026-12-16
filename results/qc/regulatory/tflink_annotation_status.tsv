@@ -1,0 +1,6 @@
+tflink_status	n_pairs	pct
+interaction_not_found	6292	35.61
+tf_without_outgoing_edges	4938	27.94
+interaction_found	4462	25.25
+target_node_unavailable	1416	8.01
+tf_node_unavailable	563	3.19
