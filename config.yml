@@ -67,7 +67,7 @@ qc:
   min_het_donors: 15
   min_timepoints: 2
   min_tf_sd: 0.1
-  min_imputation_r2: 0.8
+  min_imputation_info: 0.8
   min_het_gp: 0.9
   require_imputation_quality: true
   exclude_hla: true
