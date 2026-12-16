@@ -1,0 +1,8 @@
+mapping_status	n_nodes
+"unique_consensus"	17042
+"ambiguous_consensus"	1376
+"unmapped"	1036
+"unique_uniprot"	385
+"ambiguous_single_method"	216
+"unique_entrez"	89
+"conflicting_identifiers"	3

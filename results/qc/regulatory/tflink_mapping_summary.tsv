@@ -1,0 +1,11 @@
+metric	count
+"TFLink nodes"	20147
+"Mapped TFLink nodes"	17516
+"Unique mapped Ensembl genes"	17495
+"Candidate SNP-TF-gene triplets"	18339
+"Unique TF-target pairs"	17671
+"Candidate TF genes"	515
+"Candidate target genes"	2140
+"Candidate TFs represented in TFLink"	496
+"Candidate target genes represented in TFLink"	1981
+"TF-target pairs with both nodes available"	15692

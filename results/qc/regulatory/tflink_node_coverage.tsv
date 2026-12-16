@@ -1,0 +1,5 @@
+tf_node_available	target_node_available	n_pairs	n_tfs	n_target_genes	pct
+TRUE	TRUE	15692	495	1972	88.8
+TRUE	FALSE	1416	382	157	8.01
+FALSE	TRUE	517	19	451	2.93
+FALSE	FALSE	46	13	38	0.26
