@@ -1,0 +1,4 @@
+biotype	n_observations	n_triplets	n_donors	n_genes	n_tfs
+"protein_coding"	1632331	17792	90	2086	515
+"antisense"	25679	306	86	29	199
+"lincRNA"	21985	241	89	25	151
