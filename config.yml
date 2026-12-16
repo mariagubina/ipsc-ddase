@@ -45,6 +45,9 @@ metadata_columns:
   day: day
   batch: experiment
 
+# ReMap 2022 non-redundant peaks in GRCh37 coordinates
+remap: reference/remap/ReMap2022_nr_hg19.bed.gz
+
 # Locally prepared mapping between cell lines and biological donors
 line_map: data/line_map.tsv
 

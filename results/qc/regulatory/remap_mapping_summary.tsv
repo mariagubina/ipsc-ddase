@@ -1,0 +1,5 @@
+mapping_status	n_targets	candidate_targets
+"ambiguous_symbol"	23	0
+"unique_symbol"	1086	360
+"unmapped_symbol"	30	0
+"rescued_expression_symbol"	36	10

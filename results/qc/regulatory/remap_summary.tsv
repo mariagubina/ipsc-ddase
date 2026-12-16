@@ -1,0 +1,12 @@
+metric	count
+"Candidate SNP-TF pairs"	17584
+"Candidate SNPs"	4060
+"Candidate TF genes"	515
+"ReMap peak overlaps"	1067011
+"SNPs overlapping ReMap peaks"	4049
+"ReMap targets"	1175
+"Mapped ReMap targets"	1122
+"Candidate TF genes in ReMap overlaps"	370
+"ReMap-supported SNP-TF pairs"	3631
+"ReMap-supported SNPs"	1604
+"ReMap-supported TF genes"	257
