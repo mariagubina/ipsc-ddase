@@ -1,0 +1,8 @@
+annotation	n_triplets	pct
+"ReMap"	3847	20.98
+"ADASTRA significant"	91	0.5
+"ADASTRA concordant"	79	0.43
+"TFLink"	4677	25.5
+"TFLink small-scale"	11	0.06
+"At least one database"	6156	33.57
+"All three databases"	69	0.38

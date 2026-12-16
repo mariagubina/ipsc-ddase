@@ -1,0 +1,6 @@
+subset	n_triplets	pct_triplets	n_snps	n_tfs	n_genes	n_snp_tf	n_tf_gene
+"A: All motifbreakR"	18339	100	4060	515	2140	17584	17671
+"B: ReMap OR ADASTRA"	3860	21.05	1608	260	1178	3644	3746
+"C: B AND TFLink"	2381	12.98	1126	196	893	2259	2305
+"D: Concordant ASB"	79	0.43	66	46	68	75	78
+"E: ReMap AND D AND TFLink"	60	0.33	51	36	53	57	59

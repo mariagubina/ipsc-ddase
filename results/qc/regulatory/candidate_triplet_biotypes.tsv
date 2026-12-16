@@ -1,0 +1,4 @@
+biotype	n_triplets	n_snps	n_tfs	n_genes	remap_supported	adastra_supported	adastra_concordant	tflink_supported	median_donors
+"protein_coding"	17792	3958	515	2086	3742	87	75	4675	24
+"antisense"	306	66	199	29	53	3	3	2	24
+"lincRNA"	241	49	151	25	52	1	1	0	26
