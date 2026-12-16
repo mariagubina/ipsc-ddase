@@ -1,0 +1,12 @@
+metric	count
+Reporter SNP observations	1923977
+Gene-phase-block observations	945209
+Phase-consistent oriented observations	629722
+Observations after coverage QC	624017
+Observations with eligible trajectories	549164
+Eligible donor-SNP-gene trajectories	158541
+Final ASE observations	438105
+Final donors	90
+Informative regulatory SNPs	4614
+Informative target genes	2287
+Informative SNP-gene pairs	4799

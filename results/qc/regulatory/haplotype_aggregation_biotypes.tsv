@@ -1,0 +1,4 @@
+biotype	candidate_pairs	informative_pairs	regulatory_snps	target_genes	median_donors	retention_pct
+antisense	2304	73	73	32	25.0	3.17
+lincRNA	1449	62	62	30	25.0	4.28
+protein_coding	14183	4664	4494	2225	24.0	32.88
