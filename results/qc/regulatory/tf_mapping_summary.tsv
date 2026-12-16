@@ -1,0 +1,11 @@
+metric	count
+"Input motif models"	1268
+"Successfully mapped motif models"	1216
+"Motif models with expression available"	665
+"Eligible motif models"	665
+"Rescued motif models"	22
+"Input motif hits"	27878
+"Retained motif hits"	18640
+"Regulatory SNPs"	4060
+"Unique TF genes"	515
+"Unique SNP-TF pairs"	17584

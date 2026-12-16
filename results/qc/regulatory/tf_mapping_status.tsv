@@ -1,0 +1,12 @@
+mapping_status	expression_available	protein_coding	eligible_tf	motif_models
+"ambiguous_consensus"	FALSE	FALSE	FALSE	44
+"ambiguous_single_method"	FALSE	FALSE	FALSE	5
+"conflicting_methods"	FALSE	FALSE	FALSE	1
+"rescued_expression_symbol"	TRUE	TRUE	TRUE	22
+"unique_consensus"	TRUE	TRUE	TRUE	627
+"unique_consensus"	FALSE	TRUE	FALSE	527
+"unique_consensus"	FALSE	FALSE	FALSE	4
+"unique_single_method"	TRUE	TRUE	TRUE	16
+"unique_single_method"	FALSE	FALSE	FALSE	4
+"unique_single_method"	FALSE	TRUE	FALSE	16
+"unmapped"	FALSE	FALSE	FALSE	2
