@@ -40,6 +40,9 @@ adastra: reference/adastra/ADASTRA.v.6.1.Mabel.zip
 adastra_build: GRCh38
 adastra_fdr: 0.05
 
+# UniProt human protein identifier annotation
+uniprot: reference/adastra/uniprot_human.tsv
+
 # Processed ChIP-seq data
 # https://zenodo.org/records/7513233/files/Reproducible_ChIPseq_Peaks_GRCh38_hg38.zip
 chipseq_dir: reference/chipseq/peaks_hg38

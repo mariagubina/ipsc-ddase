@@ -1,0 +1,9 @@
+metric	count
+"ADASTRA TF files"	1140
+"Files with UniProt accessions"	1135
+"Files mapped to Ensembl genes"	1097
+"Candidate TF genes"	515
+"Candidate TF genes with ADASTRA files"	377
+"Candidate TF genes without ADASTRA files"	138
+"Candidate SNP-TF pairs"	17584
+"SNP-TF pairs with available TF files"	14359
