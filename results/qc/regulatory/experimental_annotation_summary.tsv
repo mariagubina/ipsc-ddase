@@ -1,0 +1,13 @@
+metric	count
+"Candidate SNP-TF pairs"	17584
+"ReMap-supported pairs"	3631
+"Tested ASB pairs"	1301
+"Significant ASB pairs"	87
+"ReMap and significant ASB"	74
+"ReMap or significant ASB"	3644
+"Conflicting motif directions"	21
+"Valid PERFECTOS-APE predictions"	1250
+"Concordant motifbreakR and ASB"	75
+"All three directions concordant"	73
+"SNPs with all three directions concordant"	65
+"TFs with all three directions concordant"	45

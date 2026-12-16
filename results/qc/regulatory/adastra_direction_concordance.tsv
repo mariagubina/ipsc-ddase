@@ -1,0 +1,5 @@
+comparison	n	concordant	discordant	concordance_pct
+"motifbreakR vs ASB"	87	75	12	86.21
+"PERFECTOS-APE vs ASB"	85	73	12	85.88
+"motifbreakR vs PERFECTOS-APE"	1249	1224	25	98
+"motifbreakR vs PERFECTOS-APE (significant ASB)"	85	84	1	98.82

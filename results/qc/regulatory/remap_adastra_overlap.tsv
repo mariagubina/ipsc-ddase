@@ -1,0 +1,11 @@
+remap_support	adastra_status	n_pairs	n_snps	n_tfs
+FALSE	"snp_not_found"	10451	3549	375
+TRUE	"tf_file_unavailable"	137	134	13
+TRUE	"snp_not_found"	2607	1324	237
+FALSE	"tf_file_unavailable"	3088	2055	138
+TRUE	"tested_nonsignificant"	813	536	137
+FALSE	"tested_nonsignificant"	401	335	116
+TRUE	"significant_REF"	43	40	30
+FALSE	"significant_ALT"	2	2	2
+TRUE	"significant_ALT"	31	28	22
+FALSE	"significant_REF"	11	11	7
