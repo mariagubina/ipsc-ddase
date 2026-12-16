@@ -1,0 +1,12 @@
+metric	count
+Phased promoter SNPs	32526
+Promoter SNP-gene pairs	36884
+Phased ASE SNPs	194262
+Exonic ASE SNPs	78436
+Ambiguous exonic SNPs	4103
+Unambiguous exonic SNPs	74333
+Eligible reporter SNPs	71556
+Genes with eligible reporters	13044
+Candidate regulatory SNPs	15763
+Candidate regulatory SNP-gene pairs	17936
+Candidate target genes	8130

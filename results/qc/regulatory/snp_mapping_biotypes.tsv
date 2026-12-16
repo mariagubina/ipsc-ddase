@@ -1,0 +1,4 @@
+biotype	regulatory_snps	regulatory_pairs	regulatory_genes	reporter_snps	reporter_genes
+antisense	2291	2304	943	1664	658
+lincRNA	1411	1449	603	2054	661
+protein_coding	12940	14183	6584	67838	11725
