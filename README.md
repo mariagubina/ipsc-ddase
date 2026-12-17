@@ -9,7 +9,7 @@ The aim is to identify candidate regulatory SNP–transcription factor (TF)–ta
 - [Cuomo et al. (2020)](https://doi.org/10.1038/s41467-020-14457-z): longitudinal single-cell RNA-seq and allele-specific read counts (days 0–3); [processed data](https://zenodo.org/records/3625024) and phased HipSci genotypes (GRCh37).
 - [Madrigal et al. (2023)](https://doi.org/10.1038/s41467-023-36116-9): external [ATAC-seq](https://zenodo.org/records/7581535) and [ChIP-seq](https://zenodo.org/records/7513233) data used to annotate regulatory regions. These experiments were performed in a different stem cell system.
 - HOCOMOCO v13 and motifbreakR: predictions of allele-dependent TF motif changes.
-- ReMap 2022, ADASTRA Mabel v6.1 and TFLink v1.0 (via Netzschleuder): experimental annotations of candidate SNP–TF and TF–gene interactions.
+- ReMap 2022, ADASTRA Mabel v6.1 and TFLink v1.0: experimental annotations of candidate SNP–TF and TF–gene interactions.
 - Li et al. (2019), [GSE109524](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109524): independent CRISPR screens of definitive endoderm differentiation.
 
 ## Analysis
@@ -39,8 +39,6 @@ cbind(alt_hap_reads, ref_hap_reads) ~
 A likelihood-ratio test evaluates the additional within-donor component (`delta_within`), accounting for differentiation stage, baseline TF expression, between-donor differences in TF changes and donor-specific allelic imbalance. Constant adjustment terms are omitted when applicable. P-values are adjusted by the Benjamini–Hochberg procedure across successfully tested triplets. TF mRNA abundance is a proxy for TF activity, not a direct measurement of binding or protein activity.
 
 ## Current dataset and main results
-
-Results as of December 16–17, 2026.
 
 | Quantity | Count |
 |---|---:|
@@ -88,9 +86,7 @@ See [candidate subset summary](results/qc/regulatory/candidate_subset_summary.ts
 - **CRISPR screening:** The FDR < 0.05 TF set recovered JUN as a replicated FDR hit and ETV1 as a replicated Z-score hit, but stratified permutation tests did not show significant overall enrichment for replicated CRISPR hits or ranks. [Validation summary](results/qc/regulatory/crispr_validation_summary.tsv) · [Permutation tests](results/qc/regulatory/crispr_permutation_tests.tsv).
 - **GO enrichment:** No GO terms passed FDR < 0.05 in either standard or stratified enrichment analysis of the significant TF and target gene sets (with or without experimental support). [Enrichment summary](results/qc/regulatory/go_enrichment_summary.tsv).
 
-### Additional exploratory analyses (local results, not yet committed)
-
-These analyses have been run separately from the repository's primary workflow. Their output tables and scripts are not included in the current repository snapshot.
+### Additional exploratory analyses
 
 - **Dynamic ASE:** Comparing beta-binomial models with and without a categorical day effect identified 193 of 4,798 successfully tested SNP–gene pairs at FDR < 0.05 using the original aggregated ASE counts; 158 of 4,188 tested pairs using aggregated counts restricted to matched observations; and 135 of 4,185 using a single reporter SNP. Among the 4,185 comparable pairs, 121 were significant in all three analyses.
 - **Single-reporter sensitivity:** Of the 88 significant experimentally supported triplets, 87 could be retested after using one reporter SNP. All 87 remained nominally significant and 45 passed FDR < 0.05 within this selected subset. For rs13191012–SP1–LYRM4, the effect direction was retained (β = −0.138), but the subset-adjusted FDR was 0.116. This is a sensitivity check on selected candidates, not an independent replication or a new genome-wide significance estimate.
@@ -106,5 +102,3 @@ Taken together, the results provide candidates for further investigation, but th
 - [`data/`](data/): input manifests and cell-line-to-donor mapping.
 - [`results/qc/`](results/qc/): QC, model diagnostics and follow-up summary tables.
 - [`results/models/regulatory/`](results/models/regulatory/): significant triplets with experimental annotations.
-
-The repository documents the current analysis and shares selected results. Large input datasets, reference files and many intermediate outputs must be obtained or generated separately using the paths in `config.yml`.
